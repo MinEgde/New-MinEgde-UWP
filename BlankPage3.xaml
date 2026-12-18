@@ -1,4 +1,4 @@
-﻿<Page
+<Page
     x:Class="New_MinEgde_UWP_RTM.BlankPage3"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -16,8 +16,8 @@
         <Popup>
             <Grid Background="#FFE5E5E5"/>
         </Popup>
-        <Button Content="Tset for Error" Margin="66,222,0,0" Height="50" Width="272" VerticalAlignment="Top" FontSize="20" Foreground="White" Click="Button_Click"/>
-        <Button Content="Back" Margin="66,318,0,0" VerticalAlignment="Top" Height="50" Width="272" FontSize="20" Click="Button_Click_1"/>
+        <Button Content="Test for Error" Margin="66,222,0,0" Height="50" Width="272" VerticalAlignment="Top" FontSize="20" Foreground="White" Click="TestErrorButton_Click"/>
+        <Button Content="Back" Margin="66,318,0,0" VerticalAlignment="Top" Height="50" Width="272" FontSize="20" Click="BackButton_Click"/>
 
     </Grid>
 </Page>

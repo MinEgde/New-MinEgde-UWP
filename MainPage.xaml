@@ -1,4 +1,4 @@
-﻿<Page
+<Page
     x:Class="New_MinEgde_UWP_RTM.MainPage"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -13,7 +13,6 @@
             <ColumnDefinition Width="0*"/>
             <ColumnDefinition/>
         </Grid.ColumnDefinitions>
-        <Image HorizontalAlignment="Left" Height="100" Margin="873,524,0,0" VerticalAlignment="Top" Width="100" ImageOpened="Image_ImageOpened" Grid.ColumnSpan="2"/>
         <TextBlock HorizontalAlignment="Left" Margin="79,100,0,0" Text="Sign in" TextWrapping="Wrap" VerticalAlignment="Top" Height="84" Width="230" FontSize="40" Grid.ColumnSpan="2"/>
         <TextBlock HorizontalAlignment="Left" Margin="139,284,0,0" TextWrapping="Wrap" VerticalAlignment="Top" RenderTransformOrigin="0.319,0" Grid.ColumnSpan="2"><Run Text="Name"/><Run Text=":"/></TextBlock>
         <TextBlock HorizontalAlignment="Left" Margin="130,364,0,0" Text="Password:" TextWrapping="Wrap" VerticalAlignment="Top" Grid.ColumnSpan="2"/>
@@ -23,11 +22,10 @@
             <CommandBar.Content>
                 <Grid/>
             </CommandBar.Content>
-            <AppBarButton Icon="Accept" Label="OK!" Click="AppBarButton_Click_1"/>
-            <AppBarButton Icon="Cancel" Label="Sign UP" Click="AppBarButton_Click_2"/>
+            <AppBarButton Icon="Accept" Label="OK!" Click="OkButton_Click"/>
+            <AppBarButton Icon="Cancel" Label="Sign UP" Click="SignUpButton_Click"/>
         </CommandBar>
-        <Button Content="Debug Settings" Margin="1259,151,0,0" VerticalAlignment="Top" Width="217" Height="50" Click="Button_Click_1" FontSize="20" Grid.ColumnSpan="2"/>
-        <Button Content="Debug Settings" Margin="1259,151,0,0" VerticalAlignment="Top" Width="217" Height="50" Click="Button_Click_1" FontSize="20" Grid.ColumnSpan="2"/>
-        <Button Content="Debug Settings" Margin="79,591,0,0" VerticalAlignment="Top" Width="217" Height="50" Click="Button_Click_1" FontSize="20" Grid.ColumnSpan="2"/>
+        <Button Content="Debug Settings" Margin="1259,151,0,0" VerticalAlignment="Top" Width="217" Height="50" Click="DebugSettingsButton_Click" FontSize="20" Grid.ColumnSpan="2"/>
+        <Button Content="Debug Settings" Margin="79,591,0,0" VerticalAlignment="Top" Width="217" Height="50" Click="DebugSettingsButton_Click" FontSize="20" Grid.ColumnSpan="2"/>
     </Grid>
 </Page>

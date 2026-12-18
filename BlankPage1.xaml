@@ -1,4 +1,4 @@
-﻿<Page
+<Page
     x:Class="New_MinEgde_UWP_RTM.BlankPage1"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -22,10 +22,10 @@
                 <CommandBar.Content>
                     <Grid/>
                 </CommandBar.Content>
-                <AppBarButton Icon="Accept" Label="OK!" Click="AppBarButton_Click_1"/>
-                <AppBarButton Icon="Cancel" Label="Back" Click="AppBarButton_Click_2"/>
+                <AppBarButton Icon="Accept" Label="OK!" Click="OkButton_Click"/>
+                <AppBarButton Icon="Cancel" Label="Back" Click="BackButton_Click"/>
             </CommandBar>
-            <Button Content="Debug Settings" Width="194" Height="48" Click="Button_Click_1" FontSize="20" Canvas.Left="1292" Canvas.Top="79"/>
+            <Button Content="Debug Settings" Width="194" Height="48" Click="DebugSettingsButton_Click" FontSize="20" Canvas.Left="1292" Canvas.Top="79"/>
         </Canvas>
         <DatePicker Margin="235,545,0,0" VerticalAlignment="Top" Width="311"/>
         <PasswordBox HorizontalAlignment="Left" Margin="235,439,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.934,0.531" Width="311"/>

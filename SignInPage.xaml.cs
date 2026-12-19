@@ -5,7 +5,7 @@ using Windows.UI.Xaml.Input;
 
 namespace New_MinEgde_UWP_RTM
 {
-    /// <summary>登录页（应用启动后的第一页）。</summary>
+    /// <summary>登录页（应用启动后的第一页）。这是本机的应用锁，不是服务器登录。</summary>
     public sealed partial class SignInPage : Page
     {
         public SignInPage()
@@ -40,7 +40,7 @@ namespace New_MinEgde_UWP_RTM
                 return;
             }
 
-            Frame.NavigateAndClearHistory(typeof(HomePage));
+            Frame.NavigateAndClearHistory(typeof(ShellPage));
         }
 
         private void ShowError(string message)
@@ -50,7 +50,5 @@ namespace New_MinEgde_UWP_RTM
         }
 
         private void SignUpButton_Click(object sender, RoutedEventArgs e) => Frame.Navigate(typeof(SignUpPage));
-
-        private void DebugSettingsButton_Click(object sender, RoutedEventArgs e) => Frame.Navigate(typeof(DebugSettingsPage));
     }
 }

@@ -1,0 +1,30 @@
+<Page
+    x:Class="New_MinEgde_UWP_RTM.ServerSettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:New_MinEgde_UWP_RTM"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel x:Name="Root" Padding="24" Spacing="12" MaxWidth="560" HorizontalAlignment="Left">
+            <TextBox x:Name="HostInput" Header="服务器地址"/>
+            <TextBox x:Name="PortInput" Header="RCON 端口" InputScope="Number"/>
+            <PasswordBox x:Name="PasswordInput" Header="RCON 密码"/>
+            <TextBlock x:Name="PasswordHint" Opacity="0.7" TextWrapping="Wrap"/>
+
+            <StackPanel Orientation="Horizontal" Spacing="12">
+                <Button Content="测试连接" Click="TestButton_Click"/>
+                <Button Content="保存" Click="SaveButton_Click"/>
+            </StackPanel>
+
+            <TextBlock x:Name="StatusText" TextWrapping="Wrap" IsTextSelectionEnabled="True"/>
+
+            <TextBlock TextWrapping="Wrap" Opacity="0.8" Margin="0,12,0,0"
+                       Text="服务器端需要在 server.properties 里设置 enable-rcon=true、rcon.port=25575、rcon.password=你的密码，然后重启服务器。"/>
+            <TextBlock TextWrapping="Wrap" Foreground="#FFD13438"
+                       Text="安全提醒：RCON 是未加密的明文协议，密码和命令都会明文经过网络。不建议把 RCON 端口直接开放到公网，最好在防火墙里只允许你自己的 IP 访问，或通过 VPN / SSH 隧道连接。密码只保存在本机的 Windows 凭据保险箱里。"/>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

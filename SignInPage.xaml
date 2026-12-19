@@ -10,15 +10,14 @@
 
     <Grid Padding="24">
         <StackPanel MaxWidth="360" HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="16">
-            <TextBlock Text="Sign in" FontSize="40"/>
+            <TextBlock Text="MinEgde MC 管理后台" FontSize="32"/>
             <TextBox x:Name="NameInput" Header="Name"/>
             <PasswordBox x:Name="PasswordInput" Header="Password" KeyDown="PasswordInput_KeyDown"/>
             <TextBlock x:Name="ErrorText" Foreground="#FFD13438" TextWrapping="Wrap" Visibility="Collapsed"/>
             <StackPanel Orientation="Horizontal" Spacing="12">
-                <Button Content="OK!" MinWidth="120" Click="OkButton_Click"/>
+                <Button Content="Sign in" MinWidth="120" Click="OkButton_Click"/>
                 <Button Content="Sign UP" MinWidth="120" Click="SignUpButton_Click"/>
             </StackPanel>
         </StackPanel>
-        <Button Content="Debug Settings" HorizontalAlignment="Right" VerticalAlignment="Top" Click="DebugSettingsButton_Click"/>
     </Grid>
 </Page>

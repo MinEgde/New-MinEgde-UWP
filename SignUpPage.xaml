@@ -20,6 +20,5 @@
                 <Button Content="Back" MinWidth="120" Click="BackButton_Click"/>
             </StackPanel>
         </StackPanel>
-        <Button Content="Debug Settings" HorizontalAlignment="Right" VerticalAlignment="Top" Click="DebugSettingsButton_Click"/>
     </Grid>
 </Page>

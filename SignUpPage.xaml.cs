@@ -5,7 +5,7 @@ using Windows.UI.Xaml.Input;
 
 namespace New_MinEgde_UWP_RTM
 {
-    /// <summary>注册页。</summary>
+    /// <summary>注册页（本机应用锁的账号）。</summary>
     public sealed partial class SignUpPage : Page
     {
         private const int MaxNameLength = 64;
@@ -61,7 +61,7 @@ namespace New_MinEgde_UWP_RTM
                 return;
             }
 
-            Frame.NavigateAndClearHistory(typeof(HomePage));
+            Frame.NavigateAndClearHistory(typeof(ShellPage));
         }
 
         private void ShowError(string message)
@@ -71,7 +71,5 @@ namespace New_MinEgde_UWP_RTM
         }
 
         private void BackButton_Click(object sender, RoutedEventArgs e) => Frame.GoBackOrNavigate(typeof(SignInPage));
-
-        private void DebugSettingsButton_Click(object sender, RoutedEventArgs e) => Frame.Navigate(typeof(DebugSettingsPage));
     }
 }

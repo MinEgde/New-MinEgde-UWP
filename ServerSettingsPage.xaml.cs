@@ -36,6 +36,16 @@ namespace New_MinEgde_UWP_RTM
             host = HostInput.Text.Trim();
             port = 0;
 
+            // 允许把地址写成「地址:端口」。只有一个冒号时按端口拆开；
+            // IPv6 地址含多个冒号，不做拆分。
+            int colon = host.IndexOf(':');
+            if (colon > 0 && colon == host.LastIndexOf(':'))
+            {
+                PortInput.Text = host.Substring(colon + 1);
+                host = host.Substring(0, colon);
+                HostInput.Text = host;
+            }
+
             if (!HostPattern.IsMatch(host))
             {
                 StatusText.Text = "服务器地址无效（只允许字母、数字、点、减号和冒号）。";
@@ -61,7 +71,7 @@ namespace New_MinEgde_UWP_RTM
             }
 
             Root.IsEnabled = false;
-            StatusText.Text = "正在测试连接...";
+            StatusText.Text = "正在测试连接：" + host + ":" + port + " ...";
             try
             {
                 string output = await ServerConnection.TestConnectionAsync(host, port, PasswordInput.Password);
@@ -69,7 +79,7 @@ namespace New_MinEgde_UWP_RTM
             }
             catch (Exception ex)
             {
-                StatusText.Text = "连接失败：" + ex.Message;
+                StatusText.Text = "连接失败（" + host + ":" + port + "）：" + ex.Message;
             }
             finally
             {
@@ -98,7 +108,7 @@ namespace New_MinEgde_UWP_RTM
                 await ServerConnection.SaveSettingsAsync(host, port, PasswordInput.Password);
                 PasswordInput.Password = string.Empty;
                 RefreshHint();
-                StatusText.Text = "已保存。";
+                StatusText.Text = "已保存：" + host + ":" + port;
             }
             catch (Exception ex)
             {

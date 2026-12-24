@@ -25,7 +25,6 @@
             <AppBarButton Icon="Accept" Label="OK!" Click="OkButton_Click"/>
             <AppBarButton Icon="Cancel" Label="Sign UP" Click="SignUpButton_Click"/>
         </CommandBar>
-        <Button Content="Debug Settings" Margin="1259,151,0,0" VerticalAlignment="Top" Width="217" Height="50" Click="DebugSettingsButton_Click" FontSize="20" Grid.ColumnSpan="2"/>
         <Button Content="Debug Settings" Margin="79,591,0,0" VerticalAlignment="Top" Width="217" Height="50" Click="DebugSettingsButton_Click" FontSize="20" Grid.ColumnSpan="2"/>
     </Grid>
 </Page>

@@ -9,7 +9,7 @@
     Background="{ThemeResource SystemControlAcrylicWindowBrush}">
 
     <Grid>
-        <TextBlock HorizontalAlignment="Left" Margin="519,394,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="113" Width="929" FontSize="40"><Run Text="oh no!  app has a Error"/><LineBreak/><Run/></TextBlock>
+        <TextBlock HorizontalAlignment="Left" Margin="519,394,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="113" Width="929" FontSize="40"><Run Text="oh no! The app hit an error."/><LineBreak/><Run/></TextBlock>
         <Button Content="off App" Margin="374,688,0,0" VerticalAlignment="Top" Height="61" Width="317" RenderTransformOrigin="0.5,0.5" UseLayoutRounding="False" d:LayoutRounding="Auto" FontSize="20" Click="ExitButton_Click">
             <Button.RenderTransform>
                 <CompositeTransform Rotation="0.853"/>

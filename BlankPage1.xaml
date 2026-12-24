@@ -10,29 +10,21 @@
 
     <Grid>
         <Canvas Margin="-10,0,10,0">
-            <Image Height="100" Width="100"/>
-            <Image Height="100" Width="100"/>
-            <Image Height="100" Canvas.Left="1104" Canvas.Top="663" Width="100"/>
-            <CommandBar>
-                <CommandBar.Content>
-                    <Grid/>
-                </CommandBar.Content>
-            </CommandBar>
-            <CommandBar Width="1221" Canvas.Left="269">
+            <CommandBar Width="900" Canvas.Left="269">
                 <CommandBar.Content>
                     <Grid/>
                 </CommandBar.Content>
                 <AppBarButton Icon="Accept" Label="OK!" Click="OkButton_Click"/>
                 <AppBarButton Icon="Cancel" Label="Back" Click="BackButton_Click"/>
             </CommandBar>
-            <Button Content="Debug Settings" Width="194" Height="48" Click="DebugSettingsButton_Click" FontSize="20" Canvas.Left="1292" Canvas.Top="79"/>
+            <Button Content="Debug Settings" Width="194" Height="48" Click="DebugSettingsButton_Click" FontSize="20" Canvas.Left="1000" Canvas.Top="79"/>
         </Canvas>
         <DatePicker Margin="235,545,0,0" VerticalAlignment="Top" Width="311"/>
         <PasswordBox HorizontalAlignment="Left" Margin="235,439,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.934,0.531" Width="311"/>
         <TextBlock HorizontalAlignment="Left" Margin="158,446,0,0" Text="Password:" TextWrapping="Wrap" VerticalAlignment="Top"/>
         <TextBlock HorizontalAlignment="Left" Margin="148,552,0,0" TextWrapping="Wrap" VerticalAlignment="Top"><Run Text="Date of Birth"/><Run Text=":"/></TextBlock>
         <TextBlock HorizontalAlignment="Left" Margin="168,341,0,0" Text="Name:" TextWrapping="Wrap" VerticalAlignment="Top" RenderTransformOrigin="0.838,0.658"/>
-        <TextBox HorizontalAlignment="Left" Margin="235,334,0,0" Text="&#xD;&#xA;" TextWrapping="Wrap" VerticalAlignment="Top" Width="311" Height="32"/>
+        <TextBox HorizontalAlignment="Left" Margin="235,334,0,0" Text="" TextWrapping="Wrap" VerticalAlignment="Top" Width="311" Height="32"/>
         <TextBlock HorizontalAlignment="Left" Margin="91,150,0,0" Text="Sign UP" TextWrapping="Wrap" VerticalAlignment="Top" Height="158" Width="406" FontSize="40"/>
     </Grid>
 </Page>

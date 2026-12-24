@@ -4,7 +4,7 @@ using Windows.UI.Xaml.Controls;
 
 namespace New_MinEgde_UWP_RTM
 {
-    /// <summary>调试设置页。</summary>
+    /// <summary>调试设置页（从登录页进入）。</summary>
     public sealed partial class BlankPage4 : Page
     {
         public BlankPage4()

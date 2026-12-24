@@ -9,11 +9,8 @@
     Background="{ThemeResource SystemControlAcrylicWindowBrush}">
 
     <Grid>
-        <TextBox HorizontalAlignment="Left" Height="219" Margin="522,1197,0,0" Text="TextBox" TextWrapping="Wrap" VerticalAlignment="Top" Width="21"/>
         <TextBlock HorizontalAlignment="Left" Margin="132,46,0,0" Text="Home" TextWrapping="Wrap" VerticalAlignment="Top" Height="65" Width="202" FontSize="40"/>
-        <Image HorizontalAlignment="Left" Height="100" Margin="1376,22,0,0" VerticalAlignment="Top" Width="100" Source="/Assets/default-user.png"/>
         <Image HorizontalAlignment="Left" Height="120" Margin="27,22,0,0" VerticalAlignment="Top" Width="134" Source="/Assets/SmallTile.scale-400.png"/>
-        <ProgressBar HorizontalAlignment="Center" Height="55" Width="414" IsIndeterminate="True"/>
         <Button Content="Debug Settings" Margin="1259,151,0,0" VerticalAlignment="Top" Width="217" Height="50" Click="DebugSettingsButton_Click" FontSize="20"/>
 
         <!-- 核心控件 1：用于自动展示用户头像，增加了裁剪拉伸属性 -->

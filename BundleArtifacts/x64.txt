@@ -1,2 +1,2 @@
-MainPackage=C:\Users\mc163\Documents\New-MinEgde-UWP-RTM\bin\x64\Debug\New-MinEgde-UWP-RTM_1.2.0.0_x64_Debug.msix
-SymbolPackage=C:\Users\mc163\Documents\New-MinEgde-UWP-RTM\obj\x64\Debug\Symbols\New-MinEgde-UWP-RTM_1.2.0.0_x64_Debug.appxsym
+MainPackage=C:\Users\MinEgde\Desktop\123\repos\New-MinEgde-UWP-push\bin\x64\Debug\New-MinEgde-UWP_1.2.0.0_x64_Debug.msix
+SymbolPackage=C:\Users\MinEgde\Desktop\123\repos\New-MinEgde-UWP-push\obj\x64\Debug\Symbols\New-MinEgde-UWP_1.2.0.0_x64_Debug.appxsym
